@@ -1,7 +1,4 @@
-git remote add origin <your-new-repo-url>
-git add .
-git commit -m "Initial commit"
-git push -u origin main# Banking Data Analysis Project
+Analysis Project
 
 A complete data analysis project exploring banking customer data using Python for EDA and Power BI for visualization.
 
@@ -39,3 +36,4 @@ The dataset contains banking customer information with various attributes includ
 ---
 
 _Project in progress_
+# Banking-dashboard
